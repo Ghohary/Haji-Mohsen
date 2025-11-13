@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON ÉLÉGANCE - Haute Couture & Luxury Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">MAISON ÉLÉGANCE</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#evening-dresses" class="nav-link">Evening Dresses</a></li>
+                <li><a href="#bridal" class="nav-link">Bridal</a></li>
+                <li><a href="#haute-couture" class="nav-link">Haute Couture</a></li>
+                <li><a href="#mens" class="nav-link">Men's</a></li>
+                <li><a href="#accessories" class="nav-link">Accessories</a></li>
+                <li><a href="#atelier" class="nav-link">Our Atelier</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="cart-btn" aria-label="Shopping cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-in-up">Where Dreams Meet Elegance</h1>
+                    <p class="hero-subtitle fade-in-up delay-1">Discover our Spring/Summer 2025 Collection</p>
+                    <a href="#collections" class="btn-primary fade-in-up delay-2">Explore Collection</a>
+                </div>
+                <div class="hero-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- Featured Quote -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote class="luxury-quote">
+                <p>"Fashion is the armor to survive the reality of everyday life"</p>
+                <cite> Maison Élégance</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Collections</h2>
+                <p class="section-subtitle">Exquisite craftsmanship meets timeless elegance</p>
+            </div>
+
+            <div class="collections-grid">
+                <div class="collection-card large" data-category="evening">
+                    <div class="collection-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #2c1810 0%, #5a3826 100%);">
+                            <div class="image-overlay">
+                                <h3>Evening Dresses</h3>
+                                <p>Captivate with grace</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Evening Dresses</h3>
+                        <p>Exquisite gowns for unforgettable moments</p>
+                        <a href="#evening-dresses" class="btn-link">Discover Collection ’</a>
+                    </div>
+                </div>
+
+                <div class="collection-card" data-category="bridal">
+                    <div class="collection-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f8f8f8 0%, #e8e8e8 100%);">
+                            <div class="image-overlay">
+                                <h3>Bridal</h3>
+                                <p>Your perfect day</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Bridal Collection</h3>
+                        <p>Dreams woven in silk and lace</p>
+                        <a href="#bridal" class="btn-link">View Bridal ’</a>
+                    </div>
+                </div>
+
+                <div class="collection-card" data-category="couture">
+                    <div class="collection-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                            <div class="image-overlay">
+                                <h3>Haute Couture</h3>
+                                <p>Artistry refined</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Haute Couture</h3>
+                        <p>Bespoke masterpieces crafted for you</p>
+                        <a href="#haute-couture" class="btn-link">Explore Couture ’</a>
+                    </div>
+                </div>
+
+                <div class="collection-card" data-category="mens">
+                    <div class="collection-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);">
+                            <div class="image-overlay">
+                                <h3>Men's</h3>
+                                <p>Refined masculinity</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Men's Collection</h3>
+                        <p>Sophisticated tailoring for the modern gentleman</p>
+                        <a href="#mens" class="btn-link">Shop Men's ’</a>
+                    </div>
+                </div>
+
+                <div class="collection-card large" data-category="accessories">
+                    <div class="collection-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #8e6f3e 0%, #c9a961 100%);">
+                            <div class="image-overlay">
+                                <h3>Accessories</h3>
+                                <p>The finishing touch</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Accessories</h3>
+                        <p>Curated pieces to complete your ensemble</p>
+                        <a href="#accessories" class="btn-link">View All ’</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evening Dresses Section -->
+    <section class="product-section" id="evening-dresses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Evening Dresses</h2>
+                <p class="section-subtitle">Enchanting silhouettes for memorable evenings</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Midnight Serenade</h3>
+                        <p class="product-description">Flowing silk gown with intricate beading</p>
+                        <p class="product-price">$12,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #191970 0%, #4169e1 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sapphire Dreams</h3>
+                        <p class="product-description">Hand-embroidered velvet evening gown</p>
+                        <p class="product-price">$15,800</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #800020 0%, #dc143c 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Crimson Elegance</h3>
+                        <p class="product-description">Dramatic off-shoulder silk creation</p>
+                        <p class="product-price">$18,200</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #556b2f 0%, #6b8e23 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Emerald Enchantment</h3>
+                        <p class="product-description">Sculptural silk taffeta masterpiece</p>
+                        <p class="product-price">$14,900</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bridal Section -->
+    <section class="product-section bridal-section" id="bridal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Bridal Collection</h2>
+                <p class="section-subtitle">Your journey to forever begins here</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fff5ee 0%, #faf0e6 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Eternal Grace</h3>
+                        <p class="product-description">Classic A-line with French lace</p>
+                        <p class="product-price">$22,000</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fffaf0 0%, #ffefd5 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Renaissance Dream</h3>
+                        <p class="product-description">Ball gown with cathedral train</p>
+                        <p class="product-price">$28,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f8f8ff 0%, #f0f8ff 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Celestial Whisper</h3>
+                        <p class="product-description">Ethereal tulle and silk organza</p>
+                        <p class="product-price">$25,800</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fffff0 0%, #fafad2 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Hour</h3>
+                        <p class="product-description">Champagne silk with pearl details</p>
+                        <p class="product-price">$24,200</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Haute Couture Section -->
+    <section class="product-section couture-section" id="haute-couture">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Haute Couture</h2>
+                <p class="section-subtitle">Bespoke artistry, exclusively yours</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Request Consultation</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Noir Mystique</h3>
+                        <p class="product-description">Architectural silk creation</p>
+                        <p class="product-price">From $35,000</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Request Consultation</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Majesty</h3>
+                        <p class="product-description">Hand-pleated couture gown</p>
+                        <p class="product-price">From $42,000</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #e0115f 0%, #ff1493 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Request Consultation</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ruby Passion</h3>
+                        <p class="product-description">Embellished silk masterpiece</p>
+                        <p class="product-price">From $38,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #c0c0c0 0%, #e8e8e8 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Request Consultation</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Platinum Reverie</h3>
+                        <p class="product-description">Crystalline silk composition</p>
+                        <p class="product-price">From $45,000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Men's Section -->
+    <section class="product-section mens-section" id="mens">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Men's Collection</h2>
+                <p class="section-subtitle">Sartorial excellence redefined</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #1c1c1c 0%, #2f2f2f 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Savile Row Signature</h3>
+                        <p class="product-description">Hand-tailored three-piece suit</p>
+                        <p class="product-price">$8,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #00008b 0%, #191970 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Midnight Blue Tuxedo</h3>
+                        <p class="product-description">Silk lapel dinner jacket</p>
+                        <p class="product-price">$6,800</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #8b7355 0%, #a0826d 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Autumn Heritage</h3>
+                        <p class="product-description">Cashmere sports coat</p>
+                        <p class="product-price">$5,200</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #708090 0%, #778899 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sterling Elegance</h3>
+                        <p class="product-description">Wool-silk blend suit</p>
+                        <p class="product-price">$7,400</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section class="product-section accessories-section" id="accessories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Accessories</h2>
+                <p class="section-subtitle">The art of finishing touches</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #daa520 0%, #ffd700 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Opulent Evening Clutch</h3>
+                        <p class="product-description">Embellished satin with crystals</p>
+                        <p class="product-price">$2,800</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4682b4 0%, #5f9ea0 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Azure Silk Scarf</h3>
+                        <p class="product-description">Hand-painted Italian silk</p>
+                        <p class="product-price">$1,200</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #e6e6fa 0%, #d8bfd8 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lavender Pearl Necklace</h3>
+                        <p class="product-description">South Sea pearls, 18K gold</p>
+                        <p class="product-price">$15,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);"></div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Leather Portfolio</h3>
+                        <p class="product-description">Handcrafted Italian calfskin</p>
+                        <p class="product-price">$3,200</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atelier Section -->
+    <section class="atelier-section" id="atelier">
+        <div class="container">
+            <div class="atelier-content">
+                <div class="atelier-text">
+                    <h2 class="section-title">Our Atelier</h2>
+                    <p class="atelier-description">
+                        Step into our world where tradition meets innovation. Our master artisans combine centuries-old techniques with contemporary vision to create pieces that transcend time. Each garment is a testament to our unwavering commitment to perfection.
+                    </p>
+                    <p class="atelier-description">
+                        From the initial sketch to the final stitch, every detail is meticulously crafted in our Parisian atelier. We invite you to experience the artistry behind each creation through private consultations and bespoke services.
+                    </p>
+                    <a href="#contact" class="btn-primary">Book a Consultation</a>
+                </div>
+                <div class="atelier-image">
+                    <div class="placeholder-image" style="background: linear-gradient(135deg, #2c2c2c 0%, #3f3f3f 100%); height: 600px;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience-section">
+        <div class="container">
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Personal Styling</h3>
+                    <p>Dedicated style consultants to curate your perfect look</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="3" x2="9" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3>Bespoke Service</h3>
+                    <p>Custom creations tailored exclusively to your vision</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Global Delivery</h3>
+                    <p>White-glove delivery service worldwide</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Lifetime Care</h3>
+                    <p>Complimentary alterations and preservation services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join Our Circle</h2>
+                <p>Be the first to discover new collections and exclusive events</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>MAISON ÉLÉGANCE</h3>
+                    <p>Where artistry meets elegance. Crafting dreams since 1985.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M9 21c.6-2.7 1.3-5.3 2-8 0 0-.5-1-0.5-2.5 0-2.4 1.4-4.2 3.1-4.2 1.5 0 2.2 1.1 2.2 2.4 0 1.5-0.9 3.7-1.4 5.7-.4 1.7.9 3.1 2.5 3.1 3 0 5.1-3.9 5.1-8.5 0-3.5-2.4-6.1-6.7-6.1-4.9 0-7.9 3.6-7.9 7.7 0 1.4.4 2.4 1.1 3.1.3.4.4.5.3.9l-.3 1.3c-.1.4-.4.5-.7.4-2.2-.9-3.2-3.3-3.2-6 0-4.4 3.7-9.7 11-9.7 5.8 0 9.6 4.2 9.6 8.7 0 6-3.3 10.5-8.2 10.5-1.6 0-3.1-.9-3.6-1.9z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#evening-dresses">Evening Dresses</a></li>
+                        <li><a href="#bridal">Bridal</a></li>
+                        <li><a href="#haute-couture">Haute Couture</a></li>
+                        <li><a href="#mens">Men's</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#atelier">Our Atelier</a></li>
+                        <li><a href="#bespoke">Bespoke Service</a></li>
+                        <li><a href="#styling">Personal Styling</a></li>
+                        <li><a href="#care">Garment Care</a></li>
+                        <li><a href="#alterations">Alterations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Paris Flagship</li>
+                        <li>31 Avenue Montaigne</li>
+                        <li>75008 Paris, France</li>
+                        <li><a href="tel:+33142562700">+33 1 42 56 27 00</a></li>
+                        <li><a href="mailto:contact@maisonelegance.com">contact@maisonelegance.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Maison Élégance. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#shipping">Shipping & Returns</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
