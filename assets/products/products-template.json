@@ -1,0 +1,79 @@
+[
+  {
+    "id": "prod001",
+    "name": "Heritage Diamond Ring",
+    "category": "Rings",
+    "collection": "Heritage",
+    "price": 25000,
+    "currency": "USD",
+    "images": [
+      "assets/products/rings/heritage-ring-001-1.jpg",
+      "assets/products/rings/heritage-ring-001-2.jpg",
+      "assets/products/rings/heritage-ring-001-3.jpg"
+    ],
+    "thumbnail": "assets/products/rings/heritage-ring-001-thumb.jpg",
+    "description": "Exceptional diamond ring from our Heritage collection, featuring timeless elegance and unparalleled craftsmanship.",
+    "details": {
+      "metal": "Platinum 950",
+      "gemstone": "Diamond",
+      "carats": 2.5,
+      "cut": "Round Brilliant",
+      "clarity": "VVS1",
+      "color": "D",
+      "certification": "GIA Certified",
+      "size": "Adjustable"
+    },
+    "inStock": true,
+    "featured": true,
+    "createdAt": "2024-01-15",
+    "tags": ["diamond", "platinum", "engagement", "heritage"]
+  },
+  {
+    "id": "prod002",
+    "name": "Modern Elegance Necklace",
+    "category": "Necklaces",
+    "collection": "Modern Elegance",
+    "price": 35000,
+    "currency": "USD",
+    "images": [
+      "assets/products/necklaces/modern-necklace-001-1.jpg",
+      "assets/products/necklaces/modern-necklace-001-2.jpg"
+    ],
+    "thumbnail": "assets/products/necklaces/modern-necklace-001-thumb.jpg",
+    "description": "Contemporary design meets classic beauty in this stunning necklace from our Modern Elegance collection.",
+    "details": {
+      "metal": "18K White Gold",
+      "gemstone": "Diamond and Sapphire",
+      "totalCarats": 5.2,
+      "length": "16 inches (adjustable)",
+      "certification": "GIA Certified"
+    },
+    "inStock": true,
+    "featured": true,
+    "createdAt": "2024-02-20",
+    "tags": ["necklace", "gold", "sapphire", "modern"]
+  },
+  {
+    "id": "prod003",
+    "name": "Bespoke Creation - Custom Design",
+    "category": "Bespoke",
+    "collection": "Bespoke Creations",
+    "price": null,
+    "currency": "USD",
+    "images": [
+      "assets/products/bespoke/bespoke-placeholder.jpg"
+    ],
+    "thumbnail": "assets/products/bespoke/bespoke-thumb.jpg",
+    "description": "One-of-a-kind masterpieces crafted exclusively for you. Work with our master artisans to create your perfect piece.",
+    "details": {
+      "customizable": true,
+      "consultationRequired": true,
+      "leadTime": "8-12 weeks",
+      "materials": "Client's choice"
+    },
+    "inStock": true,
+    "featured": false,
+    "createdAt": "2024-01-01",
+    "tags": ["bespoke", "custom", "unique"]
+  }
+]

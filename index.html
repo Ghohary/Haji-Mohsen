@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON LUMIÈRE - Exceptional Luxury Experiences</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>MAISON LUMIÈRE</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Our Heritage</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="book-btn-nav" onclick="openBookingModal()">Book Appointment</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Since 1873</p>
+            <h1 class="hero-title">Timeless<br>Elegance</h1>
+            <p class="hero-description">Discover the pinnacle of luxury craftsmanship</p>
+            <button class="cta-btn" onclick="openBookingModal()">
+                <span>Schedule a Private Viewing</span>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <div class="shimmer"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="section-subtitle">Our Heritage</p>
+                    <h2 class="section-title">A Legacy of Excellence</h2>
+                    <p class="about-text">
+                        For over 150 years, Maison Lumière has been the epitome of luxury and sophistication.
+                        Each piece tells a story of unparalleled craftsmanship, exceptional quality, and timeless beauty.
+                    </p>
+                    <p class="about-text">
+                        Our artisans dedicate their lives to perfecting their craft, ensuring every creation
+                        meets the highest standards of excellence. We invite you to experience the extraordinary.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>150+</h3>
+                            <p>Years of Heritage</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Master Artisans</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3></h3>
+                            <p>Possibilities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <p class="section-subtitle">Exclusive Services</p>
+            <h2 class="section-title">Bespoke Experiences</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                            <path d="M2 17L12 22L22 17"/>
+                            <path d="M2 12L12 17L22 12"/>
+                        </svg>
+                    </div>
+                    <h3>Private Consultation</h3>
+                    <p>Experience personalized service in our exclusive salon with dedicated specialists.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6V12L16 14"/>
+                        </svg>
+                    </div>
+                    <h3>Bespoke Creations</h3>
+                    <p>Collaborate with our artisans to create unique pieces tailored to your vision.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>VIP Concierge</h3>
+                    <p>Enjoy white-glove service with dedicated support for all your luxury needs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Global Locations</h3>
+                    <p>Visit our boutiques in the world's most prestigious locations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Preview (For Future Products) -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <p class="section-subtitle">Collections</p>
+            <h2 class="section-title">Exquisite Artistry</h2>
+            <p class="collections-intro">Coming Soon - Explore our curated collections</p>
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Heritage Collection</h3>
+                        <p>Timeless designs inspired by our rich history</p>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Modern Elegance</h3>
+                        <p>Contemporary sophistication meets classic beauty</p>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Bespoke Creations</h3>
+                        <p>One-of-a-kind masterpieces crafted for you</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Experience Unparalleled Luxury</h2>
+                <p>Schedule a private consultation with our specialists</p>
+                <button class="cta-btn-large" onclick="openBookingModal()">
+                    <span>Book Your Appointment</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Visit Our Salon</h2>
+                    <div class="contact-item">
+                        <h4>Address</h4>
+                        <p>123 Place Vendôme<br>Paris, 75001<br>France</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+33 1 23 45 67 89</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>contact@maisonlumiere.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Hours</h4>
+                        <p>Monday - Saturday: 10:00 - 19:00<br>Sunday: By Appointment Only</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <p>Map Location</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MAISON LUMIÈRE</h3>
+                    <p>Exceptional luxury since 1873</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#about">Our Heritage</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#" onclick="openBookingModal(); return false;">Book Appointment</a></li>
+                        <li><a href="#">Bespoke Service</a></li>
+                        <li><a href="#">Care & Repair</a></li>
+                        <li><a href="#">Valuation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Maison Lumière. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-overlay" onclick="closeBookingModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+            <div class="modal-header">
+                <h2>Book Your Appointment</h2>
+                <p>Experience personalized luxury service</p>
+            </div>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time *</label>
+                        <select id="time" name="time" required>
+                            <option value="">Select time</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Type *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select service</option>
+                        <option value="consultation">Private Consultation</option>
+                        <option value="bespoke">Bespoke Creation</option>
+                        <option value="viewing">Private Viewing</option>
+                        <option value="valuation">Valuation Service</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your preferences or requirements"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span>Confirm Appointment</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        <div class="success-content">
+            <div class="success-icon"></div>
+            <h3>Appointment Requested</h3>
+            <p>Thank you for your interest. We will contact you shortly to confirm your appointment.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
